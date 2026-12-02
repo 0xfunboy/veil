@@ -1,0 +1,35 @@
+export type Scope = { roomId: string; actorId: string; characterId: string };
+export type Persona = { name?: string; style?: string; bio?: string; privateObjective?: string };
+export type MessageInput = Scope & { text: string; displayName?: string; messageId?: string; persona?: Persona; signal?: { situation: string } };
+export type Standing = { rapport: number; friend: boolean; band: 'friend' | 'warm' | 'neutral' | 'prickly' | 'hostile'; interactions: number; conflicts: number; lastConflictAt: number | null; friendSince: number | null; firstSeenAt: number; updatedAt: number };
+export type Heat = { value: number; updatedAt: number };
+export type MemoryChange = { type: string; memoryId?: string; revision?: number; reason?: string };
+export type Memory = Scope & { id: string; key: string; category: string; text: string | null; status: string; revision: number; confidence: number; salience: number; provenance: Array<{ messageId: string; at: number; source: string }>; createdAt: number; updatedAt: number; lastUsedAt: number | null; useCount: number; hasEmbedding?: boolean };
+export type EmbeddingAdapter = { name?: string; dimensions?: number; embed(texts: string[]): Promise<number[][]> };
+export type LLMAdapter = { name?: string; generate(input: { system: string; user: string }): Promise<string> };
+export type CortexOptions = { clock?: () => number | Date; embedding?: EmbeddingAdapter | null; llm?: LLMAdapter | null; env?: Record<string, string | undefined> };
+export type CortexDecision = { source: string; intents: string[]; toolCalls: Array<{ tool: string; status: string }>; valueTarget: string; socialRole: string; needsGrounding: boolean; confidence: number; reason: string };
+export type ReplyPlan = { intent: string; tone: string; roastBudget: string; memoryUseMode: string; maxChars: number; evidenceRule: string; forbiddenReferences: string[] };
+export type CortexReply = { text: string; mode: 'local' | 'llm'; messageId: string; cortex: CortexDecision; planner: ReplyPlan; scene: Record<string, unknown>; memoryIds: string[]; retrievedMemoryIds: string[]; provenance: { sourceMessageId: string; memories: Array<{ memoryId: string; sources: Memory['provenance'] }>; generation: 'local' | 'llm' }; standing: Standing; heat: Heat; retrieval: { method: string; warnings: string[] } };
+export class CortexStore {
+  constructor(filePath?: string, options?: CortexOptions);
+  recordMessage(input: MessageInput): { messageId: string; duplicate: boolean; changes: MemoryChange[]; standing: Standing; heat: Heat };
+  remember(input: Scope & { key: string; text: string; category?: string; sourceMessageId: string }): MemoryChange;
+  correctMemory(input: Scope & { memoryId: string; text: string; sourceMessageId: string }): MemoryChange;
+  retractMemory(input: Scope & { memoryId: string }): MemoryChange;
+  forgetAll(input: Scope): { removed: number };
+  inspect(input: Scope): Scope & { displayName: string | null; aliases: string[]; messages: Array<{ id: string; text: string; createdAt: number; changes?: MemoryChange[] }>; memories: Memory[]; replies: Array<{ id: string; text: string; createdAt: number; sourceMessageId: string }>; standing: Standing; heat: Heat };
+  retrieve(input: Scope & { query?: string; text?: string }): Promise<{ memories: Array<{ memory: Memory; relevance: number; lexical: number; semantic: number; method: string }>; method: string; warnings: string[] }>;
+  respond(input: MessageInput & { persona?: Persona; gameContext?: string | Record<string, string> }): Promise<CortexReply>;
+  close(): void;
+}
+export function createEnvironmentAdapters(env?: Record<string, string | undefined>, options?: { fetcher?: typeof fetch }): { llm?: LLMAdapter; embedding?: EmbeddingAdapter };
+export const PERSONAS: Readonly<Record<string, Persona>>;
+export function jaccard(a: string, b: string): number;
+export function cosineSimilarity(a: number[], b: number[]): number;
+export function validVector(value: unknown, dimensions?: number): boolean;
+export function analyzeScene(text: string, supplied?: { situation: string }): Record<string, unknown>;
+export function scoreTurn(input: { message: string; socialSignal?: { situation: string; humorAllowed?: boolean }; addressed?: boolean }): { delta: number; conflict: boolean };
+export function bandFor(doc: Pick<Standing, 'rapport' | 'friend'>): Standing['band'];
+export function decayedStanding(doc: Pick<Standing, 'rapport' | 'updatedAt'> | null, now: number): number;
+export function decayedHeat(doc: Heat | null, now: number, decayPerMinute?: number): number;

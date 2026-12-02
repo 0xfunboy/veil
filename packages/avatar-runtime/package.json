@@ -1,0 +1,11 @@
+{
+  "name": "@veil/avatar-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": { ".": { "types": "./src/index.d.ts", "import": "./src/index.mjs" } },
+  "peerDependencies": { "three": "0.186.1", "@pixiv/three-vrm": ">=3.0.0" },
+  "license": "SEE LICENSE IN src/vendor/air3/LICENSE.AIR3.md"
+}

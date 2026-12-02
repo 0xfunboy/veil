@@ -1,0 +1,12 @@
+{
+  "name": "@veil/cortex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scoped, persistent social cognition extracted from GoonersBot for VEIL",
+  "engines": { "node": ">=22" },
+  "exports": { ".": { "types": "./index.d.ts", "import": "./src/index.mjs" } },
+  "main": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}

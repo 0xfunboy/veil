@@ -1,0 +1,290 @@
+{
+  "source": "User-supplied airewardrop-dapp-main archive",
+  "extractedAt": "2026-11-23",
+  "upstreamFilesUnmodified": true,
+  "note": "Source hashes identify the supplied originals. Changes in copied vendor files are described in docs/AIR3_EXTRACTION.md. No .env, credentials, blockchain programs, trading code, branding, or narration recordings copied.",
+  "files": [
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-avatar.mjs",
+      "destination": "src/vendor/air3/air3-avatar.mjs",
+      "bytes": 20471,
+      "sourceSha256": "3b28a30a0c876eb1a9cb1f67d538a8fd56f87761fec1fe94dbde4067b5859855"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-face.mjs",
+      "destination": "src/vendor/air3/air3-face.mjs",
+      "bytes": 14631,
+      "sourceSha256": "bf67004472684e6eae68b962a6f5b91fb54f29250fac94b56ec0fd261701ae2b"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-attention.mjs",
+      "destination": "src/vendor/air3/air3-attention.mjs",
+      "bytes": 8830,
+      "sourceSha256": "ea1e33cd14300879e1d104ec8866fc7943ac715497bfd7bb8dea86f4270a783d"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-talk-shoulders.mjs",
+      "destination": "src/vendor/air3/air3-talk-shoulders.mjs",
+      "bytes": 4884,
+      "sourceSha256": "63e51c972a3ea54e55eb5733d3c4f7a685879a25db7eda52aa550e72f9f7298c"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-talk-posture.mjs",
+      "destination": "src/vendor/air3/air3-talk-posture.mjs",
+      "bytes": 5597,
+      "sourceSha256": "26aec796ddf03b388b4682bf3630e779428a9197a9b90e5e37709e73deee31aa"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/motion-blending.mjs",
+      "destination": "src/vendor/air3/motion-blending.mjs",
+      "bytes": 1175,
+      "sourceSha256": "ff711efcb63d4cdd28dff65d10adccb9a288328e52c409161a8506e116d9d614"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-locomotion.mjs",
+      "destination": "src/vendor/air3/air3-locomotion.mjs",
+      "bytes": 12480,
+      "sourceSha256": "df9d1a0ae44f8cad9359df00683c00999d7f7f32c172e4eeaba4716af0c20f28"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-stage-motion.mjs",
+      "destination": "src/vendor/air3/air3-stage-motion.mjs",
+      "bytes": 25294,
+      "sourceSha256": "02a908b0d7a6cb9e5438d338da5b22c8a41144a8fd2e056601de93401f85945f"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-walk-path.mjs",
+      "destination": "src/vendor/air3/air3-walk-path.mjs",
+      "bytes": 4122,
+      "sourceSha256": "5802eefa4192abd276f5b81588b9034d98d35246273f7a1ff2f238b1ee571b88"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-hair.mjs",
+      "destination": "src/vendor/air3/air3-hair.mjs",
+      "bytes": 22339,
+      "sourceSha256": "64d6e989424bc9eb9211a58139079ba5f5219d7841f176ecd800c78bd67dcafa"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-hair-wardrobe.mjs",
+      "destination": "src/vendor/air3/air3-hair-wardrobe.mjs",
+      "bytes": 17828,
+      "sourceSha256": "dc87b5d1d1b969ccf88551989b223f99caffe6e9211b0ce5cce035d0babcc4aa"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-clothing.mjs",
+      "destination": "src/vendor/air3/air3-clothing.mjs",
+      "bytes": 8147,
+      "sourceSha256": "5272690feb2a6762448590214d3bfb3d51df6f211d61a36f6ce59904b19e778e"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-footwear.mjs",
+      "destination": "src/vendor/air3/air3-footwear.mjs",
+      "bytes": 16907,
+      "sourceSha256": "e432bd238be81749c534c80e14a42a92d888070c141e1f6594f5ab2419ffcfd2"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/air3-garment-mask.mjs",
+      "destination": "src/vendor/air3/air3-garment-mask.mjs",
+      "bytes": 1752,
+      "sourceSha256": "523983fecf63feef1cc8941d43beb239ec1a87acab4b745e9ba63e5e242b6aa6"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/avatar-materials.mjs",
+      "destination": "src/vendor/air3/avatar-materials.mjs",
+      "bytes": 15462,
+      "sourceSha256": "4cbbe1b7667c85e068257d5a6ca5848dd84fb91d8b8329c99ec280ce9eca8473"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/studio-rendering.mjs",
+      "destination": "src/vendor/air3/studio-rendering.mjs",
+      "bytes": 12098,
+      "sourceSha256": "320c9cd0eaed4b435de42df4aa8b960e98ae2bb742d5cab1625fbb96896abe20"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/motion/accad-female1.mjs",
+      "destination": "src/vendor/air3/motion/accad-female1.mjs",
+      "bytes": 513825,
+      "sourceSha256": "259fe77eb411a1fa4208c63abfce3e3a5b3a9eaea0d83b8ed063786deb5853c9"
+    },
+    {
+      "source": "src/projects/air3/solana/live/avatar/runtime/LICENSE.AIR3.md",
+      "destination": "src/vendor/air3/LICENSE.AIR3.md",
+      "bytes": 5132,
+      "sourceSha256": "3ce071f210d057dc08751da3b18b4d97e013ef914ec8de4f0e062a4fecc3fd57"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/models/AIR3-runtime.glb",
+      "destination": "apps/client/public/assets/air3/models/AIR3-runtime.glb",
+      "bytes": 21666344,
+      "sourceSha256": "ec6c44a83ecd55083558dd8f30f5287c3eb3161093f7e525468fcc9ffe9ffb7d"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/Hair_S_UpdoBuns_CardsAtlas_Attribute.png",
+      "destination": "apps/client/public/assets/air3/textures/Hair_S_UpdoBuns_CardsAtlas_Attribute.png",
+      "bytes": 16843696,
+      "sourceSha256": "5b94db124992abb927bac92e134772a3b0b93efd352b3e12859d21c310fc8508"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/MouthORM.png",
+      "destination": "apps/client/public/assets/air3/textures/render/MouthORM.png",
+      "bytes": 1600,
+      "sourceSha256": "d84e56becb665246a4a8276d19c190b16c1b23b49cc1c8accf497720e10bdc3c"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/HairColorCoverage.webp",
+      "destination": "apps/client/public/assets/air3/textures/render/HairColorCoverage.webp",
+      "bytes": 804784,
+      "sourceSha256": "9f3838b59cec8c9113c0a28a881bfb3512e325a16051c29a29f6d567de29547e"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/FaceBeautyORM.png",
+      "destination": "apps/client/public/assets/air3/textures/render/FaceBeautyORM.png",
+      "bytes": 733519,
+      "sourceSha256": "cdf25a6a09ee11a3a72d67e148f00534fd78a292c035e14f684ac4ccec87d2ef"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/EyeColor.webp",
+      "destination": "apps/client/public/assets/air3/textures/render/EyeColor.webp",
+      "bytes": 63846,
+      "sourceSha256": "04cd78017b606a34c01d3702bbf26eb10ebd9c43db5326a04e42bda857d7f1dc"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/MouthColor.webp",
+      "destination": "apps/client/public/assets/air3/textures/render/MouthColor.webp",
+      "bytes": 1290,
+      "sourceSha256": "56efcd494c760cb7d041e9b1112fc8d7b2b858d429c027aabcd1651eb995fe1d"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/BrowsAnisotropy.png",
+      "destination": "apps/client/public/assets/air3/textures/render/BrowsAnisotropy.png",
+      "bytes": 222145,
+      "sourceSha256": "c2a61330d38cca55a4b290843d0d1b08cf7a7b763d1604136c5df37200bcdeb8"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/LashesCoverage.png",
+      "destination": "apps/client/public/assets/air3/textures/render/LashesCoverage.png",
+      "bytes": 256369,
+      "sourceSha256": "a89a1b07a999dfe2b2d522fe8ae2de80ab22bcdaa64f418840329e962353beb9"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/FaceBeautyColor.webp",
+      "destination": "apps/client/public/assets/air3/textures/render/FaceBeautyColor.webp",
+      "bytes": 284680,
+      "sourceSha256": "f5c0e7b4e2c699664df0cf4f4228095d3e988706a3622b3adc2fbf723302fa00"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/ClothWeave.png",
+      "destination": "apps/client/public/assets/air3/textures/render/ClothWeave.png",
+      "bytes": 802,
+      "sourceSha256": "0a18525a19999791f91f4980011fa9769f4134e73ca1e42679fce13e38f679bd"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/EyeNormal.png",
+      "destination": "apps/client/public/assets/air3/textures/render/EyeNormal.png",
+      "bytes": 368049,
+      "sourceSha256": "e24e20421d9f4db33d0919d9a34d70d4f89b2edde95e29a91a6eb482077cf22d"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/HairAnisotropy.png",
+      "destination": "apps/client/public/assets/air3/textures/render/HairAnisotropy.png",
+      "bytes": 101228,
+      "sourceSha256": "2b02c87b4d9a05b2666f919901311aff0d5931e8bb697377561b3012f5233abe"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/render/BrowsColorCoverage.webp",
+      "destination": "apps/client/public/assets/air3/textures/render/BrowsColorCoverage.webp",
+      "bytes": 1174462,
+      "sourceSha256": "453cbe19ff420b00c4cc07ec38f5f6427593cb1a5e7fb39b7a1374badcecf182"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/color/FaceColor_MAIN.webp",
+      "destination": "apps/client/public/assets/air3/textures/color/FaceColor_MAIN.webp",
+      "bytes": 306840,
+      "sourceSha256": "73d6d4e9b8ffdaa683681ea9dcf675323430bb44e69601c9cbbc998bf9675e73"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/color/Unnamed_albedo.webp",
+      "destination": "apps/client/public/assets/air3/textures/color/Unnamed_albedo.webp",
+      "bytes": 1464630,
+      "sourceSha256": "1281eeca8855df8fc96b6fc785629765e10151e2d9388c30217859f0ce727065"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/color/BodyBaseColor.webp",
+      "destination": "apps/client/public/assets/air3/textures/color/BodyBaseColor.webp",
+      "bytes": 316748,
+      "sourceSha256": "a2b80c3d84eb8822bd3f281cee778d8d8bcc3b0cd81c231af69fb29585a84bb5"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/color/1.webp",
+      "destination": "apps/client/public/assets/air3/textures/color/1.webp",
+      "bytes": 1212628,
+      "sourceSha256": "0c5d42856d9dbef86e11064ab11b1d057eaf34aad53fc74a4e04a0caec8a22b3"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/data/FaceEyeLipstickMask.png",
+      "destination": "apps/client/public/assets/air3/textures/data/FaceEyeLipstickMask.png",
+      "bytes": 36236,
+      "sourceSha256": "eb943208aa7e2edd1da3d050dd967d0608ed19b65dae22b385d6a3c33c153cc6"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/data/FaceNormal_MAIN.png",
+      "destination": "apps/client/public/assets/air3/textures/data/FaceNormal_MAIN.png",
+      "bytes": 5535150,
+      "sourceSha256": "401d7a3c91e4b6b033b3e5fcc04504f5b8a21936567d26c9a737eb9c103a5642"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/textures/data/FaceRoughness_ORM.png",
+      "destination": "apps/client/public/assets/air3/textures/data/FaceRoughness_ORM.png",
+      "bytes": 742534,
+      "sourceSha256": "54809fd6d00df2f992d18cc599b46d5911a42ec6629d9e70c0613406ea643197"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/hair/wavy.glb",
+      "destination": "apps/client/public/assets/air3/hair/wavy.glb",
+      "bytes": 318136,
+      "sourceSha256": "c17dfbd513a8d9525a4b86d9cc37d9719bd873a1275f6019c599cd9c15ca06a2"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/hair/manifest.json",
+      "destination": "apps/client/public/assets/air3/hair/manifest.json",
+      "bytes": 5659,
+      "sourceSha256": "5f8ba5783bf3971313c6f98c21739159635f31d169ad9a64f3eae88417266bbe"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/hair/wavy-source.png",
+      "destination": "apps/client/public/assets/air3/hair/wavy-source.png",
+      "bytes": 131717,
+      "sourceSha256": "9e21c43fd8d4350cdb1e31aaeb8ff5c33fcacb63ad56152c068866ef7a3eb5c0"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/footwear/boot.glb",
+      "destination": "apps/client/public/assets/air3/footwear/boot.glb",
+      "bytes": 3206212,
+      "sourceSha256": "050c5385ccf4700ed095f3f0d025447f30f6abb2dde77b3569ee6b8c53dbe829"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/footwear/boot-albedo.png",
+      "destination": "apps/client/public/assets/air3/footwear/boot-albedo.png",
+      "bytes": 2570043,
+      "sourceSha256": "c02a8075c279b031ffb65b5c302d91f0ffe16ebce7570febf02a10f4daa2830f"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/footwear/assets-manifest.json",
+      "destination": "apps/client/public/assets/air3/footwear/assets-manifest.json",
+      "bytes": 3058,
+      "sourceSha256": "2a2d61a3c6e882fd8a4a52ab6722eea933172c35a6667ba60d68c813e0a5eab5"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/clothing/crop-top.glb",
+      "destination": "apps/client/public/assets/air3/clothing/crop-top.glb",
+      "bytes": 2800472,
+      "sourceSha256": "a7f45020f75d775a79ead6b1b8006f4ee89cc3f4ada3251efcebe6e4fd3735d7"
+    },
+    {
+      "source": "public/assets/projects/air3/live/air3/clothing/crop-top.json",
+      "destination": "apps/client/public/assets/air3/clothing/crop-top.json",
+      "bytes": 11852,
+      "sourceSha256": "ed083cb0956bf8e9b438808ed2147df2b44d58471db07df71a422ff67c17c126"
+    }
+  ]
+}

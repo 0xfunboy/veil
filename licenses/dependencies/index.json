@@ -1,0 +1,162 @@
+[
+  {
+    "package": "@pixiv/three-vrm",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__three-vrm__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/three-vrm-core",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__three-vrm-core__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/three-vrm-materials-hdr-emissive-multiplier",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__three-vrm-materials-hdr-emissive-multiplier__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/three-vrm-materials-mtoon",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__three-vrm-materials-mtoon__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/three-vrm-materials-v0compat",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__three-vrm-materials-v0compat__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/three-vrm-node-constraint",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__three-vrm-node-constraint__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/three-vrm-springbone",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__three-vrm-springbone__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/types-vrm-0.0",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__types-vrm-0.0__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/types-vrmc-materials-hdr-emissive-multiplier-1.0",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__types-vrmc-materials-hdr-emissive-multiplier-1.0__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/types-vrmc-materials-mtoon-1.0",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__types-vrmc-materials-mtoon-1.0__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/types-vrmc-node-constraint-1.0",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__types-vrmc-node-constraint-1.0__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/types-vrmc-springbone-1.0",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__types-vrmc-springbone-1.0__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/types-vrmc-springbone-extended-collider-1.0",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__types-vrmc-springbone-extended-collider-1.0__LICENSE"
+    ]
+  },
+  {
+    "package": "@pixiv/types-vrmc-vrm-1.0",
+    "version": "3.5.5",
+    "license": "MIT",
+    "files": [
+      "@pixiv__types-vrmc-vrm-1.0__LICENSE"
+    ]
+  },
+  {
+    "package": "react",
+    "version": "19.2.0",
+    "license": "MIT",
+    "files": [
+      "react__LICENSE"
+    ]
+  },
+  {
+    "package": "react-dom",
+    "version": "19.2.0",
+    "license": "MIT",
+    "files": [
+      "react-dom__LICENSE"
+    ]
+  },
+  {
+    "package": "scheduler",
+    "version": "0.27.0",
+    "license": "MIT",
+    "files": [
+      "scheduler__LICENSE"
+    ]
+  },
+  {
+    "package": "three",
+    "version": "0.186.1",
+    "license": "MIT",
+    "files": [
+      "three__LICENSE"
+    ]
+  },
+  {
+    "package": "ws",
+    "version": "8.21.3",
+    "license": "MIT",
+    "files": [
+      "ws__LICENSE"
+    ]
+  },
+  {
+    "package": "zod",
+    "version": "3.24.1",
+    "license": "MIT",
+    "files": [
+      "zod__LICENSE"
+    ]
+  }
+]

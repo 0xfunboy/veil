@@ -1,0 +1,32 @@
+{
+  "project": "VEIL",
+  "version": "0.1.0",
+  "preparedOn": "2026-11-23",
+  "inputs": [
+    {
+      "name": "airewardrop-dapp-main.zip",
+      "source": "user-supplied",
+      "bytes": 58319083,
+      "sha256": "7fbfaf99074d436c7764ade947117df331217a03d5a319b2954effb628396dd2"
+    },
+    {
+      "name": "GoonersBot-main.zip",
+      "source": "user-supplied",
+      "bytes": 3473095,
+      "sha256": "ca0fd6c072b8497ea17aa232fc37152d699b5dc95421d45837bfe2526ae418ef"
+    },
+    {
+      "name": "CHARACTER_INTERACTIONS_IT.md",
+      "source": "user-supplied",
+      "bytes": 11820,
+      "sha256": "813a890997e4f42cc68169f5b8e7199097f3e538699f78e3965fbf89cd5a03b8"
+    }
+  ],
+  "characterStudio": {
+    "repository": "https://github.com/ffunch/vrm-avatar-maker",
+    "commit": "1435345c66da752e0e7a3b6cbae2c09bb1766c98",
+    "license": "MIT for creator code; per-asset CC0 and vendored notices retained"
+  },
+  "sourceManifest": "packages/avatar-runtime/SOURCE_MANIFEST.json",
+  "cortexNotice": "packages/cortex/NOTICE.md"
+}

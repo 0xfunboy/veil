@@ -1,0 +1,42 @@
+{
+  "name": "veil-social",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "VEIL browser social game \u2014 AIRewardrop S.A. development alpha",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env scripts/dev.mjs",
+    "dev:client": "vite --config apps/client/vite.config.ts --host 0.0.0.0",
+    "dev:server": "node --env-file-if-exists=.env --import tsx --watch apps/server/src/index.ts",
+    "build": "vite build --config apps/client/vite.config.ts",
+    "start": "node --env-file-if-exists=.env --import tsx apps/server/src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test packages/cortex/test/*.test.mjs apps/server/test/*.test.ts packages/avatar-runtime/test/*.test.mjs",
+    "package:release": "node scripts/package-release.mjs"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "3.5.5",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.186.1",
+    "ws": "8.21.3",
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "0.186.0",
+    "@types/ws": "^8.5.10",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vite": "8.3.8"
+  }
+}
